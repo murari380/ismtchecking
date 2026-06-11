@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISMT College</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: #0056b3;
+            color: white;
+            padding: 15px 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,86,179,0.8), rgba(0,86,179,0.8)),
+                        url('https://via.placeholder.com/1200x500');
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero img {
+            width: 120px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 20px;
+        }
+
+        h2 {
+            color: #0056b3;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .about,
+        .contact {
+            text-align: center;
+        }
+
+        /* Courses */
+        .course-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .course-card {
+            background: #f4f4f4;
+            padding: 20px;
+            border-left: 5px solid #ff7f00;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background: #0056b3;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .highlight {
+            color: #ff7f00;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">ISMT College</div>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home -->
+    <section class="hero" id="home">
+        <img src="https://via.placeholder.com/120x120?text=LOGO" alt="ISMT Logo">
+        <h1>Welcome to <span class="highlight">ISMT College</span></h1>
+        <p>Empowering students with quality education and practical skills for a successful future.</p>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <div class="container about">
+            <h2>About ISMT College</h2>
+            <p>
+                ISMT College is committed to providing internationally recognized
+                education and developing skilled professionals through quality
+                teaching, innovation, and industry-focused learning.
+            </p>
+        </div>
+    </section>
+
+    <!-- Courses -->
+    <section id="courses">
+        <div class="container">
+            <h2>Our Courses</h2>
+
+            <div class="course-list">
+                <div class="course-card">
+                    <h3>BSc (Hons) Computer Systems Engineering</h3>
+                </div>
+
+                <div class="course-card">
+                    <h3>BBA</h3>
+                </div>
+
+                <div class="course-card">
+                    <h3>BHM</h3>
+                </div>
+
+                <div class="course-card">
+                    <h3>BIT</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container contact">
+            <h2>Contact Us</h2>
+
+            <p><strong>Address:</strong> Tinkune, Kathmandu, Nepal</p>
+            <p><strong>Email:</strong> info@ismt.edu.np</p>
+            <p><strong>Phone:</strong> +977-1-XXXXXXXX</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 ISMT College. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
